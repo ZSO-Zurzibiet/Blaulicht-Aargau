@@ -1,0 +1,10 @@
+HOTFIX für Blaulicht Monitor Aargau 2.0
+
+1. Öffne dein GitHub-Repository.
+2. Öffne die Datei app.py.
+3. Klicke auf das Stiftsymbol (Edit this file).
+4. Ersetze den gesamten Inhalt durch den Inhalt der beigefügten app.py.
+5. Commit changes.
+6. Render startet danach normalerweise automatisch einen neuen Deploy.
+
+Der Hotfix enthält ein eingebettetes Dashboard als Rückfalllösung, falls templates/index.html oder static-Dateien beim ersten Upload gefehlt haben.
